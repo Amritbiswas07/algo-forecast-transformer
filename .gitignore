@@ -1,0 +1,14 @@
+# Allowlist: only my own code and write-up are tracked.
+# data/ and everything derived from it stay local (confidential).
+*
+!.gitignore
+!.github/
+!.github/README.md
+!model.py
+!features.py
+!net.py
+!requirements.txt
+!WRITEUP.md
+!experiments/
+!experiments/*.py
+!experiments/sweep.sh

@@ -1,0 +1,6 @@
+# Python >= 3.10 (harness.py uses `X | None` annotations). Tested with Python 3.12 and the versions in brackets.
+pandas>=2.0        # [3.1.2]
+numpy>=1.24        # [2.5.5]
+pyarrow>=12        # parquet reader
+scikit-learn>=1.2  # [1.9.1] calibration + harness metrics
+torch>=2.0         # [2.15.0] needs scaled_dot_product_attention; CPU is enough
